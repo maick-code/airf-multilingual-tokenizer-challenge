@@ -28,6 +28,14 @@ local_experiments/
 /submission_ref/
 /notebooks_ref/
 
+# Research experiment outputs (large tokenizer artifacts and logs)
+results/artifacts/
+results/*.log
+*.partial
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
 # Secrets, never commit
 .env
 .env.*

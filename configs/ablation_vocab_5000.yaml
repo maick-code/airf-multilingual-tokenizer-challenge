@@ -1,0 +1,26 @@
+name: ablation_vocab_5000
+role: ablation
+description: >-
+  Submitted raw-piece recipe and language weights, but with a 5,000-token
+  vocabulary instead of the 10,000-token budget. Measures the cost of a smaller
+  vocabulary.
+pre_tokenizer:
+  type: bytelevel
+  add_prefix_space: false
+  use_regex: false
+trainer:
+  vocab_size: 5000
+  min_frequency: 5
+  initial_alphabet: bytelevel
+weights:
+  units:
+    en: 32
+    fr: 41
+    ha: 136
+    sw: 240
+    yo: 176
+    am: 176
+  denominator: 32
+dataset:
+  id: Similoluwa/african-multilingual-tokenizer-challenge
+  revision: v1.0.0

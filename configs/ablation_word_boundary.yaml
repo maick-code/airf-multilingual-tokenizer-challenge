@@ -1,0 +1,26 @@
+name: ablation_word_boundary
+role: ablation
+description: >-
+  Submitted weights and vocabulary, but the ByteLevel pre-tokenizer uses the
+  default GPT-2 regex split (use_regex true) so BPE merges stay within word
+  boundaries. Isolates the raw-pieces architecture change.
+pre_tokenizer:
+  type: bytelevel
+  add_prefix_space: false
+  use_regex: true
+trainer:
+  vocab_size: 10000
+  min_frequency: 5
+  initial_alphabet: bytelevel
+weights:
+  units:
+    en: 32
+    fr: 41
+    ha: 136
+    sw: 240
+    yo: 176
+    am: 176
+  denominator: 32
+dataset:
+  id: Similoluwa/african-multilingual-tokenizer-challenge
+  revision: v1.0.0

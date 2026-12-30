@@ -1,0 +1,132 @@
+{
+  "protocol": "paired_bootstrap_on_full_validation",
+  "dataset": {
+    "id": "Similoluwa/african-multilingual-tokenizer-challenge",
+    "revision": "v1.0.0",
+    "source": "https://huggingface.co/datasets/Similoluwa/african-multilingual-tokenizer-challenge"
+  },
+  "condition_names": [
+    "baseline_character_level",
+    "baseline_word_level",
+    "submitted_bpe_raw",
+    "ablation_french_weight_1",
+    "ablation_uniform_weights",
+    "ablation_vocab_2000",
+    "ablation_vocab_5000",
+    "ablation_word_boundary"
+  ],
+  "method": "paired bootstrap resampling rows within each language; official competition score recomputed per replicate",
+  "n_boot": 1000,
+  "seed": 2026,
+  "n_rows": 24000,
+  "reference": "submitted_bpe_raw",
+  "conditions": {
+    "baseline_character_level": {
+      "point_estimate": 5.681531939636922,
+      "bootstrap_mean": 5.681709121045907,
+      "bootstrap_std": 0.006996675637878886,
+      "ci_low_2.5": 5.668208871739286,
+      "ci_high_97.5": 5.695286882707268
+    },
+    "baseline_word_level": {
+      "point_estimate": 36.98590124382655,
+      "bootstrap_mean": 36.98466143878264,
+      "bootstrap_std": 0.12714619733365212,
+      "ci_low_2.5": 36.73352687033761,
+      "ci_high_97.5": 37.23283864786456
+    },
+    "submitted_bpe_raw": {
+      "point_estimate": 1.9204967724666027,
+      "bootstrap_mean": 1.9205726961060476,
+      "bootstrap_std": 0.00486461915218696,
+      "ci_low_2.5": 1.9106448084336585,
+      "ci_high_97.5": 1.9299069319672053
+    },
+    "ablation_french_weight_1": {
+      "point_estimate": 1.949438926809668,
+      "bootstrap_mean": 1.9492865897991747,
+      "bootstrap_std": 0.004999166815965191,
+      "ci_low_2.5": 1.9395597876230943,
+      "ci_high_97.5": 1.9588548952205844
+    },
+    "ablation_uniform_weights": {
+      "point_estimate": 1.9967090763607,
+      "bootstrap_mean": 1.9967527420148172,
+      "bootstrap_std": 0.004890886531387592,
+      "ci_low_2.5": 1.9869704669063848,
+      "ci_high_97.5": 2.0060663696009033
+    },
+    "ablation_vocab_2000": {
+      "point_estimate": 2.7712749479539758,
+      "bootstrap_mean": 2.771240462403017,
+      "bootstrap_std": 0.006025334323545153,
+      "ci_low_2.5": 2.759340590054574,
+      "ci_high_97.5": 2.7828059104995972
+    },
+    "ablation_vocab_5000": {
+      "point_estimate": 2.2451629789157805,
+      "bootstrap_mean": 2.2452130578695098,
+      "bootstrap_std": 0.005303983982208889,
+      "ci_low_2.5": 2.234410211912572,
+      "ci_high_97.5": 2.255498338400952
+    },
+    "ablation_word_boundary": {
+      "point_estimate": 2.0061354211640885,
+      "bootstrap_mean": 2.0062685694205458,
+      "bootstrap_std": 0.0046964150829285085,
+      "ci_low_2.5": 1.9970116142961318,
+      "ci_high_97.5": 2.0156731839504225
+    }
+  },
+  "comparisons_vs_reference": {
+    "baseline_character_level": {
+      "reference": "submitted_bpe_raw",
+      "mean_difference": 3.7611364249398593,
+      "ci_low_2.5": 3.751739198223174,
+      "ci_high_97.5": 3.7708460062372255,
+      "probability_lower_than_reference": 0.0
+    },
+    "baseline_word_level": {
+      "reference": "submitted_bpe_raw",
+      "mean_difference": 35.064088742676596,
+      "ci_low_2.5": 34.8177531393066,
+      "ci_high_97.5": 35.304125135797584,
+      "probability_lower_than_reference": 0.0
+    },
+    "ablation_french_weight_1": {
+      "reference": "submitted_bpe_raw",
+      "mean_difference": 0.0287138936931271,
+      "ci_low_2.5": 0.013416974845116059,
+      "ci_high_97.5": 0.043366319321809926,
+      "probability_lower_than_reference": 0.0
+    },
+    "ablation_uniform_weights": {
+      "reference": "submitted_bpe_raw",
+      "mean_difference": 0.07618004590876952,
+      "ci_low_2.5": 0.07445564948818643,
+      "ci_high_97.5": 0.07802388486691017,
+      "probability_lower_than_reference": 0.0
+    },
+    "ablation_vocab_2000": {
+      "reference": "submitted_bpe_raw",
+      "mean_difference": 0.8506677662969692,
+      "ci_low_2.5": 0.8460994167157345,
+      "ci_high_97.5": 0.8554994961794664,
+      "probability_lower_than_reference": 0.0
+    },
+    "ablation_vocab_5000": {
+      "reference": "submitted_bpe_raw",
+      "mean_difference": 0.3246403617634616,
+      "ci_low_2.5": 0.3222604979641642,
+      "ci_high_97.5": 0.32713204067231066,
+      "probability_lower_than_reference": 0.0
+    },
+    "ablation_word_boundary": {
+      "reference": "submitted_bpe_raw",
+      "mean_difference": 0.08569587331449828,
+      "ci_low_2.5": 0.08235689908852206,
+      "ci_high_97.5": 0.0892424887810235,
+      "probability_lower_than_reference": 0.0
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Research layer (AIMS reproducibility study) pinned to the submission runtime.
+tokenizers==0.22.1
+datasets>=4.0,<5
+huggingface_hub>=0.30
+pyarrow>=15
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+PyYAML==6.0.2
+pytest==8.3.4

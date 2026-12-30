@@ -1,0 +1,129 @@
+{
+  "protocol": "official_dataset_summary",
+  "dataset": {
+    "id": "Similoluwa/african-multilingual-tokenizer-challenge",
+    "revision": "v1.0.0",
+    "source": "https://huggingface.co/datasets/Similoluwa/african-multilingual-tokenizer-challenge",
+    "train_jsonl_sha256": "85140695f33ff87ead838dbac449fbc7f13aec72dde4129556d7538ba17cbc4f",
+    "expected_train_jsonl_sha256": "85140695f33ff87ead838dbac449fbc7f13aec72dde4129556d7538ba17cbc4f",
+    "train_jsonl_sha256_match": true
+  },
+  "languages": {
+    "train": {
+      "en": 40000,
+      "fr": 40000,
+      "ha": 40000,
+      "sw": 40000,
+      "yo": 40000,
+      "am": 40000
+    },
+    "validation": {
+      "en": 4000,
+      "fr": 4000,
+      "ha": 4000,
+      "sw": 4000,
+      "yo": 4000,
+      "am": 4000
+    }
+  },
+  "splits": {
+    "train": {
+      "total_rows": 240000,
+      "total_characters": 29454786,
+      "total_words": 5021494,
+      "by_language": {
+        "en": {
+          "rows": 40000,
+          "characters": 5429908,
+          "words": 872502,
+          "chars_per_word": 6.223375992261336,
+          "unique_characters": 608
+        },
+        "fr": {
+          "rows": 40000,
+          "characters": 5686404,
+          "words": 906116,
+          "chars_per_word": 6.2755806099881255,
+          "unique_characters": 954
+        },
+        "ha": {
+          "rows": 40000,
+          "characters": 5251977,
+          "words": 906481,
+          "chars_per_word": 5.793808143800035,
+          "unique_characters": 738
+        },
+        "sw": {
+          "rows": 40000,
+          "characters": 4376925,
+          "words": 694439,
+          "chars_per_word": 6.302821414119887,
+          "unique_characters": 901
+        },
+        "yo": {
+          "rows": 40000,
+          "characters": 4629899,
+          "words": 840923,
+          "chars_per_word": 5.505734770008669,
+          "unique_characters": 1473
+        },
+        "am": {
+          "rows": 40000,
+          "characters": 4079673,
+          "words": 801033,
+          "chars_per_word": 5.093014894517454,
+          "unique_characters": 1585
+        }
+      }
+    },
+    "validation": {
+      "total_rows": 24000,
+      "total_characters": 2950115,
+      "total_words": 503943,
+      "by_language": {
+        "en": {
+          "rows": 4000,
+          "characters": 545187,
+          "words": 88469,
+          "chars_per_word": 6.16246368784546,
+          "unique_characters": 217
+        },
+        "fr": {
+          "rows": 4000,
+          "characters": 567579,
+          "words": 90652,
+          "chars_per_word": 6.2610753210078105,
+          "unique_characters": 320
+        },
+        "ha": {
+          "rows": 4000,
+          "characters": 519630,
+          "words": 89819,
+          "chars_per_word": 5.785301550896803,
+          "unique_characters": 366
+        },
+        "sw": {
+          "rows": 4000,
+          "characters": 444263,
+          "words": 69832,
+          "chars_per_word": 6.361882804444954,
+          "unique_characters": 247
+        },
+        "yo": {
+          "rows": 4000,
+          "characters": 469153,
+          "words": 85758,
+          "chars_per_word": 5.470661629235757,
+          "unique_characters": 365
+        },
+        "am": {
+          "rows": 4000,
+          "characters": 404303,
+          "words": 79413,
+          "chars_per_word": 5.091143767393248,
+          "unique_characters": 735
+        }
+      }
+    }
+  }
+}

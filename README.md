@@ -16,6 +16,16 @@ Your leaderboard score is based on **Hausa, Swahili, Yoruba and Amharic**. Engli
 | **Leaderboard** | [View current standings](https://airf.aims.ac.za/community/africa-multilingual-tokenizer-challenge/leaderboard/), also in [LEADERBOARD.md](LEADERBOARD.md) |
 | **Submission**  | [Read the submission guide](CONTRIBUTING.md) |
 
+> **Research study (this fork, AIMS application).** The official competition
+> toolkit and submission are unchanged. This fork adds a reproducible research
+> layer around the submitted tokenizer (`submissions/maick-dane-nkou/`):
+> byte-exact local reproduction, controlled ablations, paired bootstrap
+> uncertainty and scientific write-ups. See [`docs/report.md`](docs/report.md),
+> [`docs/statement_of_purpose.md`](docs/statement_of_purpose.md) and
+> [`docs/POSTER.md`](docs/POSTER.md). Experiment code lives in `src/`,
+> `configs/`, `scripts/` and `notebooks/`; lightweight measured artifacts are
+> committed under `results/` (see [`results/README.md`](results/README.md)).
+
 ## The Challenge
 
 Design a tokenizer that represents the competition data using as few tokens as possible while remaining **lossless, multilingual and computationally efficient**.

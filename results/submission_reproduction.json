@@ -1,0 +1,163 @@
+{
+  "protocol": "official_submission_reproduction",
+  "dataset": {
+    "id": "Similoluwa/african-multilingual-tokenizer-challenge",
+    "revision": "v1.0.0",
+    "source": "https://huggingface.co/datasets/Similoluwa/african-multilingual-tokenizer-challenge",
+    "train_jsonl_sha256": "85140695f33ff87ead838dbac449fbc7f13aec72dde4129556d7538ba17cbc4f",
+    "expected_train_jsonl_sha256": "85140695f33ff87ead838dbac449fbc7f13aec72dde4129556d7538ba17cbc4f",
+    "train_jsonl_sha256_match": true
+  },
+  "config": {
+    "name": "submitted_bpe_raw",
+    "role": "submitted",
+    "description": "Exact reproduction of submissions/maick-dane-nkou/tokenizer.json: 10,000-token byte-level BPE, min_frequency 5, raw ByteLevel pieces (use_regex false, no whitespace split), deterministic language weights x1/x1.28125/x4.25/x7.5/x5.5/x5.5 for en/fr/ha/sw/yo/am.",
+    "pre_tokenizer": {
+      "type": "bytelevel",
+      "add_prefix_space": false,
+      "use_regex": false
+    },
+    "trainer": {
+      "vocab_size": 10000,
+      "min_frequency": 5,
+      "initial_alphabet": "bytelevel"
+    },
+    "weights": {
+      "units": {
+        "en": 32,
+        "fr": 41,
+        "ha": 136,
+        "sw": 240,
+        "yo": 176,
+        "am": 176
+      },
+      "denominator": 32
+    },
+    "dataset": {
+      "id": "Similoluwa/african-multilingual-tokenizer-challenge",
+      "revision": "v1.0.0"
+    },
+    "verification": {
+      "train_jsonl_sha256": "85140695f33ff87ead838dbac449fbc7f13aec72dde4129556d7538ba17cbc4f",
+      "tokenizer_sha256": "4043a0499c1e4578bbc636a91f580abfe77dbe0ac52af4dbb0335743e973f5ed",
+      "validation_score": 1.9204967724666027
+    }
+  },
+  "n_train_rows": 240000,
+  "n_validation_rows": 24000,
+  "training": {
+    "training_seconds": 213.43694379999943,
+    "weighted_rows": 1001250,
+    "vocab_size": 10000,
+    "tokenizer_file_size_bytes": 728320,
+    "tokenizer_sha256": "4043a0499c1e4578bbc636a91f580abfe77dbe0ac52af4dbb0335743e973f5ed",
+    "strict_roundtrip_failures": 0,
+    "tokenizers_version": "0.22.1",
+    "reused_existing_artifact": false
+  },
+  "verification": {
+    "expected_tokenizer_sha256": "4043a0499c1e4578bbc636a91f580abfe77dbe0ac52af4dbb0335743e973f5ed",
+    "tokenizer_sha256_match": true,
+    "expected_train_jsonl_sha256": "85140695f33ff87ead838dbac449fbc7f13aec72dde4129556d7538ba17cbc4f",
+    "train_jsonl_sha256_match": true,
+    "expected_validation_score": 1.9204967724666027,
+    "score_absolute_error": 0.0,
+    "validation_score_match_5e-9": true,
+    "vocab_size_match": true,
+    "all_gates_passed": true
+  },
+  "validation": {
+    "tokenizer_path": "results/artifacts/submitted_bpe_raw/tokenizer.json",
+    "vocab_size": 10000,
+    "file_size_bytes": 728320,
+    "tokenizers_version": "0.22.1",
+    "valid_submission": true,
+    "validation_checks": {
+      "file_size": true,
+      "loads": true,
+      "vocabulary": true,
+      "encodes_all_languages": true,
+      "decodes": true,
+      "compatible_version": true
+    },
+    "validation_errors": [],
+    "unknown_tokens": 0,
+    "metrics": {
+      "score": 1.9204967724666027,
+      "base_score": 1.9204967724666027,
+      "scored_mean_fertility": 1.9204967724666027,
+      "unknown_penalty": 0.0,
+      "guardrail_budget": 2.208571288336593,
+      "guardrail_overages": {
+        "en": 0.0,
+        "fr": 0.0
+      },
+      "guardrail_penalty": 0.0,
+      "reconstruction": 1.0,
+      "reconstruction_penalty": 0.0,
+      "throughput_chars_per_second": 921836.3839825682,
+      "encode_seconds_median": 3.200258799999574,
+      "benchmark_repeats": 3,
+      "n_examples": 24000,
+      "per_language": {
+        "en": {
+          "tokens": 184137,
+          "words": 88469,
+          "fertility": 2.081373136352847,
+          "unknown_rate": 0.0,
+          "penalised": 2.081373136352847,
+          "is_scored": false,
+          "guardrail_headroom_fraction": 0.05759295733648086
+        },
+        "fr": {
+          "tokens": 196994,
+          "words": 90652,
+          "fertility": 2.17307946873759,
+          "unknown_rate": 0.0,
+          "penalised": 2.17307946873759,
+          "is_scored": false,
+          "guardrail_headroom_fraction": 0.016070035767663103
+        },
+        "ha": {
+          "tokens": 151067,
+          "words": 89819,
+          "fertility": 1.6819047194914216,
+          "unknown_rate": 0.0,
+          "penalised": 1.6819047194914216,
+          "is_scored": true,
+          "guardrail_headroom_fraction": null
+        },
+        "sw": {
+          "tokens": 123154,
+          "words": 69832,
+          "fertility": 1.763575438194524,
+          "unknown_rate": 0.0,
+          "penalised": 1.763575438194524,
+          "is_scored": true,
+          "guardrail_headroom_fraction": null
+        },
+        "yo": {
+          "tokens": 159815,
+          "words": 85758,
+          "fertility": 1.863557918794748,
+          "unknown_rate": 0.0,
+          "penalised": 1.863557918794748,
+          "is_scored": true,
+          "guardrail_headroom_fraction": null
+        },
+        "am": {
+          "tokens": 188443,
+          "words": 79413,
+          "fertility": 2.3729490133857176,
+          "unknown_rate": 0.0,
+          "penalised": 2.3729490133857176,
+          "is_scored": true,
+          "guardrail_headroom_fraction": null
+        }
+      }
+    },
+    "timing": {
+      "evaluation_seconds": 22.263762499998847
+    }
+  }
+}

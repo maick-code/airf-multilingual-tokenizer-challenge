@@ -1,0 +1,31 @@
+name: submitted_bpe_raw
+role: submitted
+description: >-
+  Exact reproduction of submissions/maick-dane-nkou/tokenizer.json: 10,000-token
+  byte-level BPE, min_frequency 5, raw ByteLevel pieces (use_regex false, no
+  whitespace split), deterministic language weights x1/x1.28125/x4.25/x7.5/x5.5/x5.5
+  for en/fr/ha/sw/yo/am.
+pre_tokenizer:
+  type: bytelevel
+  add_prefix_space: false
+  use_regex: false
+trainer:
+  vocab_size: 10000
+  min_frequency: 5
+  initial_alphabet: bytelevel
+weights:
+  units:
+    en: 32
+    fr: 41
+    ha: 136
+    sw: 240
+    yo: 176
+    am: 176
+  denominator: 32
+dataset:
+  id: Similoluwa/african-multilingual-tokenizer-challenge
+  revision: v1.0.0
+verification:
+  train_jsonl_sha256: 85140695f33ff87ead838dbac449fbc7f13aec72dde4129556d7538ba17cbc4f
+  tokenizer_sha256: 4043a0499c1e4578bbc636a91f580abfe77dbe0ac52af4dbb0335743e973f5ed
+  validation_score: 1.9204967724666027

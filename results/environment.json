@@ -1,0 +1,17 @@
+{
+  "protocol": "local_environment_snapshot",
+  "python": "3.12.10",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "machine": "AMD64",
+  "packages": {
+    "tokenizers": "0.22.1",
+    "datasets": "4.8.5",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.6.0",
+    "pandas": "2.3.3",
+    "pyarrow": "27.0.0",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.2",
+    "pytest": "8.3.4"
+  }
+}
