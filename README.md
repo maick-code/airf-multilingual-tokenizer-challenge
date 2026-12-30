@@ -26,6 +26,18 @@ Your leaderboard score is based on **Hausa, Swahili, Yoruba and Amharic**. Engli
 > `configs/`, `scripts/` and `notebooks/`; lightweight measured artifacts are
 > committed under `results/` (see [`results/README.md`](results/README.md)).
 
+## AIMS jury summary
+
+| Item | Evidence |
+|---|---|
+| **Submission studied** | `submissions/maick-dane-nkou/` — rank 2 on the 2026-09-16 leaderboard snapshot (score 1.9407, hidden test) |
+| **Byte-exact reproduction** | Tokenizer SHA-256 `4043a049…f5ed`, train-JSONL SHA-256 `85140695…cbc4f`, validation score **1.9204967724666027** (abs. error 0.0) — `results/submission_reproduction.json` |
+| **Baselines re-measured** | character-level **5.681532**, word-level **36.985901** on all 24,000 validation rows — `results/baseline_metrics.json` |
+| **5 controlled ablations** | all worse than the submitted config (Δ +0.029 to +0.851), paired bootstrap 95% CIs exclude 0 — `results/ablation_metrics.json` |
+| **Paired bootstrap** | 1,000 replicates, seed 2026; submitted 95% CI [1.910645, 1.929907] — `results/bootstrap_summary.json` |
+| **Scientific write-ups** | `docs/report.md` (full report), `docs/POSTER.md`, `docs/statement_of_purpose.md` |
+| **Reproducible from scratch** | `scripts/download_official_data.py` → `scripts/run_reproduction.py --force` → `scripts/run_ablations.py` → `scripts/run_bootstrap.py`; `python -m pytest -q` passes |
+
 ## The Challenge
 
 Design a tokenizer that represents the competition data using as few tokens as possible while remaining **lossless, multilingual and computationally efficient**.
@@ -227,19 +239,21 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the complete submission format.
 ## Repository
 
 ```text
-starter/
-├── starter.ipynb
-├── utils.py
-├── submission_checker.py
-└── baselines/
-
-submissions/
-competition/
-scripts/
-tests/
+competition/            # official toolkit (untouched)
+configs/                # research experiment recipes (YAML)
+data/                   # official parquets (git-ignored, downloaded locally)
+docs/                   # report.md, statement_of_purpose.md, POSTER.md
+notebooks/              # 01 exploration, 02 reproduction, 03 ablations + bootstrap
+results/                # lightweight JSON artifacts (committed); artifacts/ and *.log ignored
+scripts/                # download, reproduction, baselines, ablations, bootstrap
+src/                    # research package: config, data, training, evaluation, analysis, experiments
+starter/                # official starter notebook + utils + baselines
+submissions/            # official submission folder (untouched)
+tests/                  # official tests + research tests
 
 LEADERBOARD.md
-leaderboard.json
+leaderboard.json        # public leaderboard snapshot (upstream data, untouched)
+README.md
 ```
 
 The starter notebook runs on a free Colab CPU and installs its own dependencies.
